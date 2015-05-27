@@ -1,0 +1,14 @@
+# Printable Pedestrian-Friendly Roads
+
+## [Download the PDF](https://github.com/andreweland/printable-roads/raw/master/roads.pdf)
+
+![Road PDF thumbnails](https://github.com/andreweland/printable-roads/blob/master/images/thumbnails.png)
+
+When my daughter built a cardboard city, I looked for some roads to go with it. Everything I found was very car-centric - where were all the pedestrian crossings, cycle lanes and pavements? I decided to make a few of my own.
+
+If I had more time, or anyone wanted to help, I'd add:
+- More street features: dedicated transit lanes, [parklets](http://pavementtoparks.sfplanning.org/parklet_photos.html), benches, more trees, a fully pedestrianised street.
+- More styles: it'd be fun to choose between different countries - trees with cherry blossom from Japan, a [living street](http://en.wikipedia.org/wiki/Woonerf) from the Netherlands, and the like.
+- Better visual design: everything looks a little flat right now.
+
+Offers of help to [@andreweland](https://twitter.com/andreweland) greatly appreciated!
