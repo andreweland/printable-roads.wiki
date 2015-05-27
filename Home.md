@@ -13,6 +13,6 @@ If I had more time, or anyone wanted to help, I'd add:
 - More styles: it'd be fun to choose between different countries - trees with cherry blossom from Japan, a [living street](http://en.wikipedia.org/wiki/Woonerf) from the Netherlands, and the like.
 - Better visual design: everything looks a little flat right now.
 
-The [original SVG source is on github](https://github.com/andreweland/printable-roads/blob/master/roads.svg) and I created it with the excellent free, open source vector package [Inkscape](https://inkscape.org/).
+The [original SVG source is on github](https://github.com/andreweland/printable-roads/blob/master/roads.svg) and I created it with the excellent free, open source vector package [Inkscape](https://inkscape.org/). Licensed under [Creative Commons Attribution-ShareAlike](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Offers of help to [@andreweland](https://twitter.com/andreweland) greatly appreciated!
