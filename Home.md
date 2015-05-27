@@ -2,9 +2,11 @@
 
 ## [Download the PDF](https://github.com/andreweland/printable-roads/raw/master/roads.pdf)
 
-![Road PDF thumbnails](https://github.com/andreweland/printable-roads/blob/master/images/thumbnails.png)
+![Thumbnails of the printable roads](https://github.com/andreweland/printable-roads/blob/master/images/thumbnails.png)
 
 When my daughter built a cardboard city, I looked for some roads to go with it. Everything I found was very car-centric - where were all the pedestrian crossings, cycle lanes and pavements? I decided to make a few of my own.
+
+![Photos of the printable roads in use](https://github.com/andreweland/printable-roads/blob/master/images/photos.jpg)
 
 If I had more time, or anyone wanted to help, I'd add:
 - More street features: dedicated transit lanes, [parklets](http://pavementtoparks.sfplanning.org/parklet_photos.html), benches, more trees, a fully pedestrianised street.
